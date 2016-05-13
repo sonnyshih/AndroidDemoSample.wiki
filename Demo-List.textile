@@ -24,3 +24,4 @@ The Demo can be complied in the Android Studio.
 23. Add the Google Smart Lock Demo 
 24. Add the Fragment Demo.
 25. Add the Google Sign-In Demo
+26. Add Manager Demo and Toolbar Demo.
