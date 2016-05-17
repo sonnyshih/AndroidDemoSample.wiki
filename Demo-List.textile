@@ -25,3 +25,4 @@ The Demo can be complied in the Android Studio.
 24. Add the Fragment Demo.
 25. Add the Google Sign-In Demo
 26. Add Manager Demo and Toolbar Demo.
+27. Add Web Service Task Manager Demo.
